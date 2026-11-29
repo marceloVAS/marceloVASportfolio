@@ -4,7 +4,7 @@
   --bg: #fff;
   --border: #e5e4e7;
   --code-bg: #f4f3ec;
-  --accent: #aa3bff;
+  --accent: #d3062f;
   --accent-bg: rgba(170, 59, 255, 0.1);
   --accent-border: rgba(170, 59, 255, 0.5);
   --social-bg: rgba(244, 243, 236, 0.5);
@@ -55,15 +55,20 @@ body {
 }
 
 #root {
-  width: 1920px;
+  width: 1447px;
   max-width: 100%;
   margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
+  text-align: left;
+  /* border-inline: 1px solid var(--border); */
   min-height: 100svh;
   display: flex;
   flex-direction: column;
   box-sizing: border-box;
+}
+
+#wrapper{
+  padding-left: 50px;
+  padding-right: 50px;
 }
 
 h1,
@@ -113,6 +118,7 @@ code {
 button{
   font-family: 'Jost', sans-serif;
   font-weight: 600;
+  font-size: 15px;
   color: #fff;
   background: linear-gradient(to left, #6c757d 50%, #D3062F 50%);
   background-size: 201% 100%;
@@ -128,4 +134,9 @@ button:hover{
   text-decoration: none;
   background-position: left bottom;
   color: #fff;
+}
+
+a{
+  color: var(--accent);
+  font-weight: 500;
 }

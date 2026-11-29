@@ -1,33 +1,41 @@
-import { useState } from 'react'
-import ProjectsSection from '../src/sections/ProjectStationHome';
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import './App.css'
+import ScrollToTop from "./components/layout/ScrollToTop"
+
 import NavBar from './components/layout/NavBar'
 import Footer from './components/layout/Footer'
-import './App.css'
+import Home from "./pages/Home/Home";
+import About from "./pages/About/About";
+import Contact from "./pages/Contact/Contact";
+
+import HiddenGems from "./pages/Projects/HiddenGems/HiddenGems";
+import BeerStash from "./pages/Projects/BeerStash/BeerStash";
+import UImpactify from "./pages/Projects/UImpactify/UImpactify";
+
 
 function App() {
   return (
-    <>
+    <BrowserRouter>
+      <ScrollToTop />
+
       <NavBar/>
-      <section id="center">
-        <div>
-          <h1>Hey, I'm Marcelo</h1>
-          <p>Toronto based Front-end Developer.</p>
-          <p>As a Front-End Developer and UX Designer, I've worn multiple hats in different interactive projects.</p>
-        </div>
-        <button>
-          BOtao
-        </button>
+      <section id='wrapper'>
+
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="projects/hidden-gems" element={<HiddenGems />} />
+          <Route path="/projects/beer-stash" element={<BeerStash />} />
+          <Route path="/projects/u-impactify" element={<UImpactify />} />
+          <Route path="/contact" element={<Contact />} />
+        </Routes>
+
+        <Footer />
+        <div className="ticks"></div>
+        <section id="spacer"></section>
       </section>
-      
-      <ProjectsSection />
 
-      <Footer />
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
+    </BrowserRouter>
   )
 }
 

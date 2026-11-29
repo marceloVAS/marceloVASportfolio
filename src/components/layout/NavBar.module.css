@@ -1,15 +1,16 @@
 nav{
+  position: sticky;
+  top: 0;
   display: flex;
   justify-content: space-between;
   padding:15px;
   padding-left: 30px;
   padding-right: 30px;
-  box-shadow: var(--shadow);  
 }
 
 .menu{
   display: flex;
-  justify-content: space-around;
+  justify-content: end;
   width: 27vw;
   max-width: 500px;
   min-width: 386px;
@@ -17,6 +18,7 @@ nav{
 
 .navLink {
   position: relative;
+  margin-left: 5px;
   padding: 0.4rem 0.8rem;
   color: var(--text-h);
   font-family: var(--heading);
@@ -27,6 +29,11 @@ nav{
   overflow: hidden;
   z-index: 1;
   transition: color 0.5s ease;
+
+   &:global(.active) {
+        background-color: #d3062f;
+        color: white;
+    }
 }
 
 .navLink::before {

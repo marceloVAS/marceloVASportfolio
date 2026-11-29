@@ -4,7 +4,12 @@
   gap: 2rem;
   align-items: center;
   margin-top: 3rem;
-  padding-top: 3rem;
+  padding-bottom: 3rem;
+  border-bottom: 2px solid black ;
+
+  @media (max-width: 992px) {
+    grid-template-columns: 1fr;
+  }
 }
 
 .mediaColumn {
@@ -19,7 +24,8 @@
 }
 
 .image {
-  width: 100%;
+  width: 85%;
+  max-width: 500px;
   height: auto;
   display: block;
   border-radius: 4px;
@@ -35,46 +41,4 @@
 .description {
   margin: 0;
   line-height: 1.6;
-}
-
-/* Your left-to-right red slide animation */
-/* .ctaLink {
-  position: relative;
-  display: inline-block;
-  padding: 0.5rem 1rem;
-  font-family: 'Jost', sans-serif;
-  font-weight: 600;
-  color: #000;
-  background-color: #fff;
-  border-radius: 2px;
-  text-decoration: none;
-  overflow: hidden;
-  z-index: 1;
-  transition: color 0.5s ease;
-}
-
-.ctaLink::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-color: #d3062f;
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 0.5s ease;
-  z-index: -1;
-}
-
-.ctaLink:hover {
-  color: #fff;
-}
-
-.ctaLink:hover::before {
-  transform: scaleX(1);
-} */
-
-/* Stack into 1 column on mobile/tablet (replaces col-lg-6) */
-@media (max-width: 992px) {
-  .row {
-    grid-template-columns: 1fr;
-  }
 }

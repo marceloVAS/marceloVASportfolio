@@ -1,6 +1,6 @@
 import styles from './NavBar.module.css'
-import { useState } from "react";
-import logoImg from  '../../assets/img/vas.jpg'
+import { NavLink } from "react-router-dom";
+import logoImg from  '../../assets/img/vas-logo.svg'
 
 export default function NavBar(){
         return(
@@ -9,10 +9,10 @@ export default function NavBar(){
                 <img src={logoImg} width={150}/>
             </a>
             <div className={styles.menu}>
-                <a className={styles.navLink} href=''>Home</a>
-                <a className={styles.navLink} href=''>About Me</a>
-                <a className={styles.navLink} href=''>The Work</a>
-                <a className={styles.navLink} href=''>Contact</a>
+                <NavLink className={styles.navLink} to="/">Home</NavLink>
+                <NavLink className={styles.navLink} to="/about">About Me</NavLink>
+                {/* <NavLink className={styles.navLink} to="/work">The Work</NavLink> */}
+                <NavLink className={styles.navLink} to="/contact">Contact</NavLink>
             </div>
         </nav>
     )
